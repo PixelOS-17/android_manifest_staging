@@ -31,6 +31,7 @@
   <remove-project name="platform/external/tinycompress" />
   <remove-project name="platform/external/tremolo" />
   <remove-project name="platform/external/wpa_supplicant_8" />
+  <remove-project name="platform/external/XMP-Toolkit-SDK" />
   <remove-project name="platform/external/zstd" />
   <remove-project name="platform/frameworks/av" />
   <remove-project name="platform/frameworks/base" />
