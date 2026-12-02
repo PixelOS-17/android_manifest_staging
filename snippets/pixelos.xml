@@ -99,6 +99,7 @@
   <project path="system/security" name="PixelOS-17/android_system_security" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="system/update_engine" name="PixelOS-17/android_system_update_engine" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="system/vold" name="PixelOS-17/android_system_vold" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
+  <project path="system/zygote" name="PixelOS-17/android_system_zygote" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="trusty/user/base" name="PixelOS-17/android_trusty_user_base" revision="refs/heads/seventeen-qpr2" groups="trusty,pdk" remote="github" />
   <project path="vendor/lineage" name="PixelOS-17/android_vendor_lineage" revision="refs/heads/seventeen-qpr2" remote="github" />
   <project path="vendor/custom" name="PixelOS-17/android_vendor_custom" revision="refs/heads/seventeen-qpr2" remote="github" />
