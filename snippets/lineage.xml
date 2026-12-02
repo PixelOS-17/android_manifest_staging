@@ -126,7 +126,7 @@
   <project path="hardware/qcom-caf/sm8850/display/intf" name="LineageOS/android_vendor_qcom_opensource_display-intf" groups="qcom" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
   <project path="hardware/qcom-caf/thermal" name="LineageOS/android_hardware_qcom_thermal" groups="qcom,kaanapali-vendor" remote="lineageos" />
   <project path="hardware/qcom-caf/thermal-legacy-um" name="LineageOS/android_hardware_qcom_thermal" groups="qcom,lanai-vendor" revision="lineage-24.0-legacy-um" remote="lineageos" />
-  <project path="hardware/qcom-caf/wlan" name="LineageOS/android_hardware_qcom_wlan" groups="qcom,kaanapali-wlan" revision="lineage-24.0-caf" remote="lineageos" />
+  <project path="hardware/qcom-caf/wlan" name="PixelOS-17/android_hardware_qcom_wlan" groups="qcom,kaanapali-wlan" revision="refs/heads/seventeen-qpr2-caf" remote="github" />
   <project path="hardware/qcom/wlan" name="PixelOS-17/android_hardware_qcom_wlan" revision="refs/heads/seventeen-qpr2" groups="qcom,qcom_wlan,pdk-qcom" remote="github" />
   <project path="vendor/codeaurora/telephony" name="LineageOS/android_vendor_codeaurora_telephony" groups="qcom,qssi" remote="lineageos" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal" groups="qcom,lahaina" remote="lineageos" />
@@ -140,9 +140,9 @@
   <project path="vendor/qcom/opensource/commonsys/wfd" name="LineageOS/android_vendor_qcom_opensource_wfd-commonsys" groups="qcom,kaanapali-video" remote="lineageos" />
   <project path="vendor/qcom/opensource/core-utils-sys" name="PixelOS-17/android_vendor_qcom_opensource_core-utils-sys" revision="refs/heads/seventeen-qpr2" groups="qcom,qssi" remote="github" />
   <project path="vendor/qcom/opensource/core-utils-vendor" name="PixelOS-17/android_vendor_qcom_opensource_core-utils-vendor" revision="refs/heads/seventeen-qpr2" groups="qcom,kaanapali-vendor" remote="github" />
-  <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,lahaina" revision="lineage-24.0-legacy-um" remote="lineageos" />
+  <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" name="PixelOS-17/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,lahaina" revision="refs/heads/seventeen-qpr2-legacy-um" remote="github" />
   <project path="vendor/qcom/opensource/dataservices" name="LineageOS/android_vendor_qcom_opensource_dataservices" groups="qcom,kaanapali-vendor" remote="lineageos" />
-  <project path="vendor/qcom/opensource/display" name="LineageOS/android_vendor_qcom_opensource_display" groups="qcom" remote="lineageos" />
+  <project path="vendor/qcom/opensource/display" name="PixelOS-17/android_vendor_qcom_opensource_display" groups="qcom" revision="refs/heads/seventeen-qpr2" remote="github" />
   <project path="vendor/qcom/opensource/healthd-ext" name="LineageOS/android_vendor_qcom_opensource_healthd-ext" groups="qcom,kaanapali-vendor" remote="lineageos" />
   <project path="vendor/qcom/opensource/interfaces" name="LineageOS/android_vendor_qcom_opensource_interfaces" groups="qcom,qssi" remote="lineageos" />
   <project path="vendor/qcom/opensource/libfmjni" name="LineageOS/android_vendor_qcom_opensource_libfmjni" groups="qcom" remote="lineageos" />
@@ -151,5 +151,5 @@
   <project path="vendor/qcom/opensource/power" name="LineageOS/android_vendor_qcom_opensource_power" groups="qcom,kaanapali-vendor" remote="lineageos" />
   <project path="vendor/qcom/opensource/thermal-engine" name="LineageOS/android_vendor_qcom_opensource_thermal-engine" groups="qcom,kaanapali-vendor" remote="lineageos" />
   <project path="vendor/qcom/opensource/usb" name="LineageOS/android_vendor_qcom_opensource_usb" groups="qcom,kaanapali-vendor" remote="lineageos" />
-  <project path="vendor/qcom/opensource/vibrator" name="LineageOS/android_vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" remote="lineageos" />
+  <project path="vendor/qcom/opensource/vibrator" name="PixelOS-17/android_vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" revision="refs/heads/seventeen-qpr2" remote="github" />
 </manifest>
