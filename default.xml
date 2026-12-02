@@ -12,7 +12,7 @@
 
   <remote  name="github"
            fetch=".."
-           revision="refs/heads/seventeen-qpr2"
+           revision="refs/heads/seventeen"
            review="review.pixelos.net" />
 
   <remote  name="gitlab"
