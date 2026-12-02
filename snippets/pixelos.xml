@@ -23,6 +23,7 @@
   <project path="external/e2fsprogs" name="PixelOS-17/android_external_e2fsprogs" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/exfatprogs" name="PixelOS-17/android_external_exfatprogs" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/freetype" name="PixelOS-17/android_external_freetype" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
+  <project path="external/google-highway" name="PixelOS-17/android_external_google-highway" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/gptfdisk" name="PixelOS-17/android_external_gptfdisk" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/hplip" name="PixelOS-17/android_external_hplip" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/libcupsfilters" name="PixelOS-17/android_external_libcupsfilters" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
@@ -32,6 +33,7 @@
   <project path="external/libpng" name="PixelOS-17/android_external_libpng" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/libppd" name="PixelOS-17/android_external_libppd" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/mksh" name="PixelOS-17/android_external_mksh" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
+  <project path="external/skia" name="PixelOS-17/android_external_skia" revision="refs/heads/seventeen-qpr2" groups="pdk,qcom_msm8x26" remote="github" />
   <project path="external/tinycompress" name="PixelOS-17/android_external_tinycompress" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/tremolo" name="PixelOS-17/android_external_tremolo" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="external/wpa_supplicant_8" name="PixelOS-17/android_external_wpa_supplicant_8" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />

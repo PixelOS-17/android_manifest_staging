@@ -17,6 +17,7 @@
   <remove-project name="platform/external/exfatprogs" />
   <remove-project name="platform/external/e2fsprogs" />
   <remove-project name="platform/external/freetype" />
+  <remove-project name="platform/external/google-highway" />
   <remove-project name="platform/external/gptfdisk" />
   <remove-project name="platform/external/hplip" />
   <remove-project name="platform/external/libcupsfilters" />
@@ -26,6 +27,7 @@
   <remove-project name="platform/external/libpng" />
   <remove-project name="platform/external/libppd" />
   <remove-project name="platform/external/mksh" />
+  <remove-project name="platform/external/skia" />
   <remove-project name="platform/external/tinycompress" />
   <remove-project name="platform/external/tremolo" />
   <remove-project name="platform/external/wpa_supplicant_8" />
