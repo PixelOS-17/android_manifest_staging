@@ -129,7 +129,7 @@
   <project path="hardware/qcom-caf/wlan" name="PixelOS-17/android_hardware_qcom_wlan" groups="qcom,kaanapali-wlan" revision="refs/heads/seventeen-qpr2-caf" remote="github" />
   <project path="hardware/qcom/wlan" name="PixelOS-17/android_hardware_qcom_wlan" revision="refs/heads/seventeen-qpr2" groups="qcom,qcom_wlan,pdk-qcom" remote="github" />
   <project path="vendor/codeaurora/telephony" name="LineageOS/android_vendor_codeaurora_telephony" groups="qcom,qssi" remote="lineageos" />
-  <project path="vendor/qcom/opensource/audio-hal/st-hal" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal" groups="qcom,lahaina" remote="lineageos" />
+  <project path="vendor/qcom/opensource/audio-hal/st-hal" name="PixelOS-17/android_vendor_qcom_opensource_audio-hal_st-hal" revision="refs/heads/seventeen-qpr2" groups="qcom,lahaina" remote="github" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal-ar" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal-ar" groups="qcom,kaanapali-audio" remote="lineageos" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal-ar-legacy" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal-ar" groups="qcom,lanai-audio" revision="lineage-24.0-legacy" remote="lineageos" />
   <project path="vendor/qcom/opensource/commonsys-intf/audio" name="LineageOS/android_vendor_qcom_opensource_audio-commonsys-intf" groups="qcom,qssi" remote="lineageos" />
