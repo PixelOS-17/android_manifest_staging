@@ -8,7 +8,7 @@
   <project path="external/libncurses" name="LineageOS/android_external_libncurses" revision="lineage-24.0" remote="lineageos" />
   <project path="external/nano" name="LineageOS/android_external_nano" revision="lineage-24.0" remote="lineageos" />
   <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" revision="lineage-24.0" remote="lineageos" />
-  <project path="external/openssh" name="LineageOS/android_external_openssh" groups="pdk" revision="lineage-24.0" remote="lineageos" />
+  <project path="external/openssh" name="PixelOS-17/android_external_openssh" groups="pdk" revision="refs/heads/seventeen-qpr2" remote="github" />
   <project path="external/rsync" name="LineageOS/android_external_rsync" revision="lineage-24.0" remote="lineageos" />
   <project path="external/unrar" name="LineageOS/android_external_unrar" revision="lineage-24.0" remote="lineageos" />
   <project path="external/vim" name="LineageOS/android_external_vim" revision="lineage-24.0" remote="lineageos" />
