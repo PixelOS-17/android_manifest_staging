@@ -79,10 +79,10 @@
   <project path="hardware/qcom-caf/sm8350/display" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8350" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8450/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8450/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8450" remote="lineageos" />
-  <project path="hardware/qcom-caf/sm8450/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" remote="lineageos" />
-  <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" remote="lineageos" />
-  <project path="hardware/qcom-caf/sm8450/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" remote="lineageos" />
-  <project path="hardware/qcom-caf/sm8450/display" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8450" remote="lineageos" />
+  <project path="hardware/qcom-caf/sm8450/audio/pal" name="PixelOS-17/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-vendor" revision="refs/heads/seventeen-qpr2-caf-sm8450" remote="github" />
+  <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="PixelOS-17/android_hardware_qcom_audio-ar" groups="qcom,waipio-vendor" revision="refs/heads/seventeen-qpr2-caf-sm8450" remote="github" />
+  <project path="hardware/qcom-caf/sm8450/data-ipa-cfg-mgr" name="PixelOS-17/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,waipio-vendor" revision="refs/heads/seventeen-qpr2-caf-sm8450" remote="github" />
+  <project path="hardware/qcom-caf/sm8450/display" name="PixelOS-17/android_hardware_qcom_display" groups="qcom" revision="refs/heads/seventeen-qpr2-caf-sm8450" remote="github" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,waipio-6.6-vendor" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
