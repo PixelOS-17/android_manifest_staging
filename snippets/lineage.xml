@@ -13,7 +13,7 @@
   <project path="external/unrar" name="LineageOS/android_external_unrar" revision="lineage-24.0" remote="lineageos" />
   <project path="external/vim" name="LineageOS/android_external_vim" revision="lineage-24.0" remote="lineageos" />
   <project path="hardware/lineage/compat" name="PixelOS-17/android_hardware_lineage_compat" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="hardware/lineage/interfaces" name="LineageOS/android_hardware_lineage_interfaces" remote="lineageos" />
+  <project path="hardware/lineage/interfaces" name="PixelOS-17/android_hardware_lineage_interfaces" revision="refs/heads/seventeen-qpr2" remote="github" />
   <project path="packages/apps/EuiccPolicy" name="LineageOS/android_packages_apps_EuiccPolicy" revision="lineage-24.0" remote="lineageos" />
   <project path="packages/apps/Aperture" name="LineageOS/android_packages_apps_Aperture" revision="lineage-24.0" remote="lineageos" />
   <project path="packages/apps/FMRadio" name="LineageOS/android_packages_apps_FMRadio" revision="lineage-24.0" remote="lineageos" />
