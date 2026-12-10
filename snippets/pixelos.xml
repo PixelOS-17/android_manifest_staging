@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <project path="bionic" name="PixelOS-17/android_bionic" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="bootable/deprecated-ota" name="PixelOS-17/android_bootable_deprecated-ota" revision="refs/heads/seventeen-qpr2" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="github" />
-  <project path="bootable/recovery" name="PixelOS-17/android_bootable_recovery" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="build/make" name="PixelOS-17/android_build" revision="refs/heads/seventeen-qpr2" groups="pdk,sysui-studio" remote="github">
+  <project path="bionic" name="PixelOS-17/android_bionic" groups="pdk" remote="github" />
+  <project path="bootable/deprecated-ota" name="PixelOS-17/android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="github" />
+  <project path="bootable/recovery" name="PixelOS-17/android_bootable_recovery" groups="pdk" remote="github" />
+  <project path="build/make" name="PixelOS-17/android_build" groups="pdk,sysui-studio" remote="github">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -11,80 +11,80 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
-  <project path="build/soong" name="PixelOS-17/android_build_soong" revision="refs/heads/seventeen-qpr2" groups="pdk,tradefed,sysui-studio" remote="github" />
-  <project path="development" name="PixelOS-17/android_development" revision="refs/heads/seventeen-qpr2" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
-  <project path="device/custom/sepolicy" name="PixelOS-17/android_device_custom_sepolicy" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="external/avb" name="PixelOS-17/android_external_avb" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/bouncycastle" name="PixelOS-17/android_external_bouncycastle" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/dtc" name="PixelOS-17/android_external_dtc" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/dng_sdk" name="PixelOS-17/android_external_dng_sdk" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/e2fsprogs" name="PixelOS-17/android_external_e2fsprogs" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/google-highway" name="PixelOS-17/android_external_google-highway" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/gptfdisk" name="PixelOS-17/android_external_gptfdisk" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/libjxl" name="PixelOS-17/android_external_libjxl" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/mksh" name="PixelOS-17/android_external_mksh" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/skia" name="PixelOS-17/android_external_skia" revision="refs/heads/seventeen-qpr2" groups="pdk,qcom_msm8x26" remote="github" />
-  <project path="external/tinycompress" name="PixelOS-17/android_external_tinycompress" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/XMP-Toolkit-SDK" name="PixelOS-17/android_external_XMP-Toolkit-SDK" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="external/zstd" name="PixelOS-17/android_external_zstd" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="frameworks/av" name="PixelOS-17/android_frameworks_av" revision="refs/heads/seventeen-qpr2" groups="pdk,sysui-studio" remote="github" />
-  <project path="frameworks/base" name="PixelOS-17/android_frameworks_base" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
-  <project path="frameworks/native" name="PixelOS-17/android_frameworks_native" revision="refs/heads/seventeen-qpr2" groups="pdk,sysui-studio" remote="github" />
-  <project path="frameworks/opt/telephony" name="PixelOS-17/android_frameworks_opt_telephony" revision="refs/heads/seventeen-qpr2" groups="pdk,sysui-studio" remote="github" />
-  <project path="hardware/google/pixel" name="PixelOS-17/android_hardware_google_pixel" revision="refs/heads/seventeen-qpr2" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" />
-  <project path="hardware/google/pixel-sepolicy" name="PixelOS-17/android_hardware_google_pixel-sepolicy" revision="refs/heads/seventeen-qpr2" groups="generic_fs,pixel,pdk-desktop" remote="github" />
-  <project path="hardware/interfaces" name="PixelOS-17/android_hardware_interfaces" revision="refs/heads/seventeen-qpr2" groups="pdk,sysui-studio" remote="github" />
-  <project path="hardware/libhardware" name="PixelOS-17/android_hardware_libhardware" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="hardware/nxp/nfc" name="PixelOS-17/android_hardware_nxp_nfc" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="kernel/configs" name="PixelOS-17/android_kernel_configs" revision="refs/heads/seventeen-qpr2" groups="vts,pdk" remote="github" />
-  <project path="packages/apps/ParanoidSense" name="PixelOS-17/android_packages_apps_ParanoidSense" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="packages/apps/Settings" name="PixelOS-17/android_packages_apps_Settings" revision="refs/heads/seventeen-qpr2" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github" />
-  <project path="packages/apps/TouchGestures" name="PixelOS-17/android_packages_apps_TouchGestures" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="packages/apps/Updater" name="PixelOS-17/android_packages_apps_Updater" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="packages/apps/DolbyAtmos" name="PixelOS-17/android_packages_apps_DolbyAtmos" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="packages/apps/ColumbusService" name="PixelOS-17/android_packages_apps_ColumbusService" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="packages/modules/adb" name="PixelOS-17/android_packages_modules_adb" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="packages/modules/Bluetooth" name="PixelOS-17/android_packages_modules_Bluetooth" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="packages/modules/Connectivity" name="PixelOS-17/android_packages_modules_Connectivity" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs" remote="github" />
-  <project path="packages/modules/Permission" name="PixelOS-17/android_packages_modules_Permission" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs" remote="github" />
-  <project path="packages/modules/Wifi" name="PixelOS-17/android_packages_modules_Wifi" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
-  <project path="packages/providers/MediaProvider" name="PixelOS-17/android_packages_providers_MediaProvider" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
-  <project path="packages/services/DeviceAsWebcam" name="PixelOS-17/android_packages_services_DeviceAsWebcam" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs" remote="github" />
-  <project path="packages/services/Telecomm" name="PixelOS-17/android_packages_services_Telecomm" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs" remote="github" />
-  <project path="packages/services/Telephony" name="PixelOS-17/android_packages_services_Telephony" revision="refs/heads/seventeen-qpr2" groups="pdk-cw-fs,pdk-fs" remote="github" />
-  <project path="system/bpf" name="PixelOS-17/android_system_bpf" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/chre" name="PixelOS-17/android_system_chre" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/core" name="PixelOS-17/android_system_core" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/extras" name="PixelOS-17/android_system_extras" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/fs/fs_mgr" name="PixelOS-17/android_system_fs_fs_mgr" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/logging" name="PixelOS-17/android_system_logging" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/libziparchive" name="PixelOS-17/android_system_libziparchive" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/media" name="PixelOS-17/android_system_media" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/memory/libion" name="PixelOS-17/android_system_memory_libion" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/memory/libdmabufheap" name="PixelOS-17/android_system_memory_libdmabufheap" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/memory/libmeminfo" name="PixelOS-17/android_system_memory_libmeminfo" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/sepolicy" name="PixelOS-17/android_system_sepolicy" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/security" name="PixelOS-17/android_system_security" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/update_engine" name="PixelOS-17/android_system_update_engine" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/vold" name="PixelOS-17/android_system_vold" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="system/zygote" name="PixelOS-17/android_system_zygote" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
-  <project path="trusty/user/base" name="PixelOS-17/android_trusty_user_base" revision="refs/heads/seventeen-qpr2" groups="trusty,pdk" remote="github" />
-  <project path="vendor/lineage" name="PixelOS-17/android_vendor_lineage" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="vendor/custom" name="PixelOS-17/android_vendor_custom" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="vendor/custom-preference" name="PixelOS-17/android_vendor_custom-preference" revision="refs/heads/seventeen-qpr2" remote="github" />
-  <project path="vendor/crowdin" name="PixelOS-AOSP/android_vendor_crowdin" remote="github" revision="seventeen" />
+  <project path="build/soong" name="PixelOS-17/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" />
+  <project path="development" name="PixelOS-17/android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
+  <project path="device/custom/sepolicy" name="PixelOS-17/android_device_custom_sepolicy" remote="github" />
+  <project path="external/avb" name="PixelOS-17/android_external_avb" groups="pdk" remote="github" />
+  <project path="external/bouncycastle" name="PixelOS-17/android_external_bouncycastle" groups="pdk" remote="github" />
+  <project path="external/dtc" name="PixelOS-17/android_external_dtc" groups="pdk" remote="github" />
+  <project path="external/dng_sdk" name="PixelOS-17/android_external_dng_sdk" groups="pdk" remote="github" />
+  <project path="external/e2fsprogs" name="PixelOS-17/android_external_e2fsprogs" groups="pdk" remote="github" />
+  <project path="external/google-highway" name="PixelOS-17/android_external_google-highway" groups="pdk" remote="github" />
+  <project path="external/gptfdisk" name="PixelOS-17/android_external_gptfdisk" groups="pdk" remote="github" />
+  <project path="external/libjxl" name="PixelOS-17/android_external_libjxl" groups="pdk" remote="github" />
+  <project path="external/mksh" name="PixelOS-17/android_external_mksh" groups="pdk" remote="github" />
+  <project path="external/skia" name="PixelOS-17/android_external_skia" groups="pdk,qcom_msm8x26" remote="github" />
+  <project path="external/tinycompress" name="PixelOS-17/android_external_tinycompress" groups="pdk" remote="github" />
+  <project path="external/XMP-Toolkit-SDK" name="PixelOS-17/android_external_XMP-Toolkit-SDK" groups="pdk" remote="github" />
+  <project path="external/zstd" name="PixelOS-17/android_external_zstd" groups="pdk" remote="github" />
+  <project path="frameworks/av" name="PixelOS-17/android_frameworks_av" groups="pdk,sysui-studio" remote="github" />
+  <project path="frameworks/base" name="PixelOS-17/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
+  <project path="frameworks/native" name="PixelOS-17/android_frameworks_native" groups="pdk,sysui-studio" remote="github" />
+  <project path="frameworks/opt/telephony" name="PixelOS-17/android_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="github" />
+  <project path="hardware/google/pixel" name="PixelOS-17/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" />
+  <project path="hardware/google/pixel-sepolicy" name="PixelOS-17/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" remote="github" />
+  <project path="hardware/interfaces" name="PixelOS-17/android_hardware_interfaces" groups="pdk,sysui-studio" remote="github" />
+  <project path="hardware/libhardware" name="PixelOS-17/android_hardware_libhardware" groups="pdk" remote="github" />
+  <project path="hardware/nxp/nfc" name="PixelOS-17/android_hardware_nxp_nfc" groups="pdk" remote="github" />
+  <project path="kernel/configs" name="PixelOS-17/android_kernel_configs" groups="vts,pdk" remote="github" />
+  <project path="packages/apps/ParanoidSense" name="PixelOS-17/android_packages_apps_ParanoidSense" remote="github" />
+  <project path="packages/apps/Settings" name="PixelOS-17/android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github" />
+  <project path="packages/apps/TouchGestures" name="PixelOS-17/android_packages_apps_TouchGestures" remote="github" />
+  <project path="packages/apps/Updater" name="PixelOS-17/android_packages_apps_Updater" remote="github" />
+  <project path="packages/apps/DolbyAtmos" name="PixelOS-17/android_packages_apps_DolbyAtmos" remote="github" />
+  <project path="packages/apps/ColumbusService" name="PixelOS-17/android_packages_apps_ColumbusService" remote="github" />
+  <project path="packages/modules/adb" name="PixelOS-17/android_packages_modules_adb" groups="pdk" remote="github" />
+  <project path="packages/modules/Bluetooth" name="PixelOS-17/android_packages_modules_Bluetooth" groups="pdk" remote="github" />
+  <project path="packages/modules/Connectivity" name="PixelOS-17/android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/modules/Permission" name="PixelOS-17/android_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/modules/Wifi" name="PixelOS-17/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
+  <project path="packages/providers/MediaProvider" name="PixelOS-17/android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
+  <project path="packages/services/DeviceAsWebcam" name="PixelOS-17/android_packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/services/Telecomm" name="PixelOS-17/android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/services/Telephony" name="PixelOS-17/android_packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="system/bpf" name="PixelOS-17/android_system_bpf" groups="pdk" remote="github" />
+  <project path="system/chre" name="PixelOS-17/android_system_chre" groups="pdk" remote="github" />
+  <project path="system/core" name="PixelOS-17/android_system_core" groups="pdk" remote="github" />
+  <project path="system/extras" name="PixelOS-17/android_system_extras" groups="pdk" remote="github" />
+  <project path="system/fs/fs_mgr" name="PixelOS-17/android_system_fs_fs_mgr" groups="pdk" remote="github" />
+  <project path="system/logging" name="PixelOS-17/android_system_logging" groups="pdk" remote="github" />
+  <project path="system/libziparchive" name="PixelOS-17/android_system_libziparchive" groups="pdk" remote="github" />
+  <project path="system/media" name="PixelOS-17/android_system_media" groups="pdk" remote="github" />
+  <project path="system/memory/libion" name="PixelOS-17/android_system_memory_libion" groups="pdk" remote="github" />
+  <project path="system/memory/libdmabufheap" name="PixelOS-17/android_system_memory_libdmabufheap" groups="pdk" remote="github" />
+  <project path="system/memory/libmeminfo" name="PixelOS-17/android_system_memory_libmeminfo" groups="pdk" remote="github" />
+  <project path="system/sepolicy" name="PixelOS-17/android_system_sepolicy" groups="pdk" remote="github" />
+  <project path="system/security" name="PixelOS-17/android_system_security" groups="pdk" remote="github" />
+  <project path="system/update_engine" name="PixelOS-17/android_system_update_engine" groups="pdk" remote="github" />
+  <project path="system/vold" name="PixelOS-17/android_system_vold" groups="pdk" remote="github" />
+  <project path="system/zygote" name="PixelOS-17/android_system_zygote" groups="pdk" remote="github" />
+  <project path="trusty/user/base" name="PixelOS-17/android_trusty_user_base" groups="trusty,pdk" remote="github" />
+  <project path="vendor/lineage" name="PixelOS-17/android_vendor_lineage" remote="github" />
+  <project path="vendor/custom" name="PixelOS-17/android_vendor_custom" remote="github" />
+  <project path="vendor/custom-preference" name="PixelOS-17/android_vendor_custom-preference" remote="github" />
+  <project path="vendor/crowdin" name="PixelOS-AOSP/android_vendor_crowdin" remote="github" />
 
   <!-- Tools -->
   <project path="lineage/scripts" name="PixelOS-AOSP/scripts" groups="tools" remote="github" revision="main" />
 
   <!-- google/pixel apps -->
-  <project path="vendor/pixel/extract-utils" name="PixelOS-AOSP/android_vendor_pixel_extract-utils" remote="gitlab" revision="seventeen" >
+  <project path="vendor/pixel/extract-utils" name="PixelOS-AOSP/android_vendor_pixel_extract-utils" remote="gitlab">
     <linkfile src="extract-all.sh" dest="vendor/pixel/extract-all.sh" />
   </project>
-  <project path="vendor/pixel/clocks" name="pixelos-17/proprietary_vendor_pixel_clocks" remote="gitlab" revision="seventeen-qpr2" />
-  <project path="vendor/pixel/gms" name="pixelos-17/proprietary_vendor_pixel_gms-17.2" remote="gitlab" revision="seventeen-qpr2" />
-  <project path="vendor/pixel/gsans" name="pixelos-17/proprietary_vendor_pixel_gsans" remote="gitlab" revision="seventeen-qpr2" />
-  <project path="vendor/pixel/launcher" name="pixelos-17/proprietary_vendor_pixel_launcher" remote="gitlab" revision="seventeen-qpr2" />
-  <project path="vendor/pixel/sounds" name="pixelos-17/proprietary_vendor_pixel_sounds" remote="gitlab" revision="seventeen-qpr2" />
-  <project path="vendor/pixel/themepicker" name="pixelos-17/proprietary_vendor_pixel_themepicker" remote="gitlab" revision="seventeen-qpr2" />
+  <project path="vendor/pixel/clocks" name="pixelos-17/proprietary_vendor_pixel_clocks" remote="gitlab" />
+  <project path="vendor/pixel/gms" name="pixelos-17/proprietary_vendor_pixel_gms-17.2" remote="gitlab" />
+  <project path="vendor/pixel/gsans" name="pixelos-17/proprietary_vendor_pixel_gsans" remote="gitlab" />
+  <project path="vendor/pixel/launcher" name="pixelos-17/proprietary_vendor_pixel_launcher" remote="gitlab" />
+  <project path="vendor/pixel/sounds" name="pixelos-17/proprietary_vendor_pixel_sounds" remote="gitlab" />
+  <project path="vendor/pixel/themepicker" name="pixelos-17/proprietary_vendor_pixel_themepicker" remote="gitlab" />
 </manifest>
